@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects & Works — Amit Kumar | Game Dev & Video Editor</title>
+
+  <!-- Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="projects-page">
+
+  <!-- Moving Cosmic Stars Background Animation Layer -->
+  <canvas id="starsCanvas" class="stars-bg-canvas" aria-hidden="true"></canvas>
+
+  <div class="page-container">
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+      <a href="index.html" class="brand-logo" aria-label="Home">
+        <img src="logo-transparent.png" alt="Logo" class="brand-logo-img">
+      </a>
+      <nav>
+        <ul class="nav-items">
+          <li><a href="index.html" class="nav-pill">HOME</a></li>
+          <li><a href="#all" class="nav-pill highlight" data-nav-filter="all">PROJECTS</a></li>
+          <li><a href="#gamedev" class="nav-pill" data-nav-filter="gamedev">GAMES DEV</a></li>
+          <li><a href="#videoediting" class="nav-pill" data-nav-filter="videoediting">VIDEO EDITING</a></li>
+          <li><a href="#motiongraphics" class="nav-pill" data-nav-filter="motiongraphics">MOTION GRAPHICS</a></li>
+          <li><a href="#designproject" class="nav-pill" data-nav-filter="designproject">UI/UX DESIGN</a></li>
+          <li><a href="index.html#contact" class="nav-pill">GET IN TOUCH</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Projects Page Hero Header -->
+    <section class="projects-hero section-reveal">
+      <span class="section-tag scroll-reveal">PORTFOLIO ARCHIVE • 2026</span>
+      <h1 class="projects-hero-title kinetic-title">FEATURED PROJECTS &amp; PRODUCTIONS</h1>
+      <p class="projects-hero-subtitle scroll-reveal delay-1">
+        Comprehensive technical and artistic archive showcasing interactive game engine architecture in Unity,
+        cinematic post-production &amp; color grading, 3D kinetic typography, and gaming interfaces.
+      </p>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-pills-wrap scroll-reveal delay-2">
+        <button type="button" class="filter-pill active" data-filter="all">All Projects</button>
+        <button type="button" class="filter-pill" data-filter="gamedev">Games Dev</button>
+        <button type="button" class="filter-pill" data-filter="videoediting">Video Editing</button>
+        <button type="button" class="filter-pill" data-filter="motiongraphics">Motion Graphics</button>
+        <button type="button" class="filter-pill" data-filter="designproject">UI/UX Design</button>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Subsection 1: Game Dev Projects
+         ========================================== -->
+    <section class="project-showcase-section section-reveal" id="gamedev">
+      <div class="section-header-wrap">
+        <div>
+          <span class="section-tag">SUBSECTION 01 • UNITY &amp; 2D GAMEPLAY</span>
+          <h2 class="section-title-large">GAME DEV PROJECTS</h2>
+        </div>
+        <p class="section-desc-muted">
+          Hands-on Unity game development projects engineered with C#, featuring custom 2D arcade physics, responsive
+          combat state machines, collision handling, and dynamic audio cues.
+        </p>
+      </div>
+
+      <!-- 2 Game Dev Projects Grid -->
+      <div class="gamedev-grid">
+
+        <!-- Project 1: 2D Bird Game -->
+        <article class="gamedev-card" id="card-flappybird">
+          <div class="gamedev-card-thumb has-video-preview" data-video="lv_0_20261005084433.mp4" tabindex="0"
+            role="button" aria-label="Click thumbnail to play 2D Bird Game gameplay video">
+            <!-- Thumbnail: Original 2D Bird Game Project Thumbnail -->
+            <img src="thumb-flappybird.png" alt="2D Bird Game Unity Project Preview" loading="lazy">
+            <span class="gamedev-card-badge">2D BIRD GAME</span>
+            <span class="gamedev-card-engine">UNITY • C#</span>
+            <div class="thumb-play-overlay">
+              <div class="play-btn-circle">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                  <polygon points="6,4 20,12 6,20"></polygon>
+                </svg>
+              </div>
+              <span class="play-hint-pill">PLAY GAMEPLAY VIDEO</span>
+            </div>
+          </div>
+
+          <div class="gamedev-card-body">
+            <div class="gamedev-card-header">
+              <span class="gamedev-category-tag">2D Game Development</span>
+              <h3 class="gamedev-title">2D Bird Game</h3>
+            </div>
+
+            <p class="gamedev-desc">
+              An endless 2D bird-flying arcade game made in Unity and C#, featuring bird movement and animations, random
+              pipe spawning, score &amp; high score system, sound effects, pause &amp; resume, and game over logic.
+            </p>
+
+            <div class="gamedev-tags-row">
+              <span class="tech-chip">Unity</span>
+              <span class="tech-chip">C#</span>
+              <span class="tech-chip">2D Gameplay</span>
+              <span class="tech-chip">Score System</span>
+              <span class="tech-chip">Sound FX</span>
+            </div>
+
+            <div class="gamedev-card-footer">
+              <a href="#" class="showcase-btn-primary gamedev-btn-play" data-project="flappybird" aria-label="Play 2D Bird Game">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M21 6H3c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-10 7H8v3H6v-3H3v-2h3V8h2v3h3v2zm4.5 2c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm4-3c-.83 0-1.5-.67-1.5-1.5S18.67 9 19.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+                </svg>
+                <span>Play Game</span>
+              </a>
+              <a href="#" class="showcase-btn-secondary gamedev-btn-code" data-project="flappybird" aria-label="Source code for 2D Bird Game">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                <span>Source Code</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Action RPG Game -->
+        <article class="gamedev-card" id="card-actionrpg">
+          <div class="gamedev-card-thumb has-video-preview" data-video="Timeline 1.mp4" tabindex="0" role="button"
+            aria-label="Click thumbnail to play Action RPG Game gameplay video">
+            <!-- Thumbnail: Action RPG Game Artwork -->
+            <img src="thumb-actionrpg.png" alt="Action RPG Game Unity 2D Project Preview" loading="lazy">
+            <span class="gamedev-card-badge">2D ACTION RPG</span>
+            <span class="gamedev-card-engine">UNITY • C#</span>
+            <div class="thumb-play-overlay">
+              <div class="play-btn-circle">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                  <polygon points="6,4 20,12 6,20"></polygon>
+                </svg>
+              </div>
+              <span class="play-hint-pill">PLAY GAMEPLAY VIDEO</span>
+            </div>
+          </div>
+
+          <div class="gamedev-card-body">
+            <div class="gamedev-card-header">
+              <span class="gamedev-category-tag">2D Action Game</span>
+              <h3 class="gamedev-title">Action RPG Game</h3>
+            </div>
+
+            <p class="gamedev-desc">
+              A 2D action RPG game developed in Unity, featuring player movement, enemy combat, coin collection, health
+              management, and interactive game menus.
+            </p>
+
+            <div class="gamedev-tags-row">
+              <span class="tech-chip">Unity</span>
+              <span class="tech-chip">C#</span>
+              <span class="tech-chip">Player Controls</span>
+              <span class="tech-chip">Combat System</span>
+              <span class="tech-chip">Coin Collection</span>
+              <span class="tech-chip">Health &amp; Menus</span>
+            </div>
+
+            <div class="gamedev-card-footer">
+              <a href="#" class="showcase-btn-primary gamedev-btn-play" data-project="actionrpg" aria-label="Play Action RPG Game">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M21 6H3c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-10 7H8v3H6v-3H3v-2h3V8h2v3h3v2zm4.5 2c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm4-3c-.83 0-1.5-.67-1.5-1.5S18.67 9 19.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+                </svg>
+                <span>Play Game</span>
+              </a>
+              <a href="#" class="showcase-btn-secondary gamedev-btn-code" data-project="actionrpg" aria-label="Source code for Action RPG Game">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                <span>Source Code</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Subsection 2: Video Editing Projects
+         ========================================== -->
+    <section class="project-showcase-section section-reveal" id="videoediting">
+      <div class="section-header-wrap">
+        <div>
+          <span class="section-tag">SUBSECTION 02 • POST-PRODUCTION</span>
+          <h2 class="section-title-large">CINEMATIC &amp; COMMERCIAL VIDEO EDITING</h2>
+        </div>
+        <p class="section-desc-muted">
+          Pacing-driven video editing, precision audio mastering, and color science using Premiere Pro and DaVinci
+          Resolve for commercial, narrative, and digital media.
+        </p>
+      </div>
+
+      <!-- Featured Project 1: Men's Grooming Promotional Video -->
+      <div class="showcase-featured-card" id="card-videoedit">
+        <div class="showcase-image-wrap has-video-preview" data-video="Hair.mp4" tabindex="0" role="button"
+          aria-label="Click thumbnail to play Men's Grooming Promotional Video">
+          <img src="thumb-hair.jpg" alt="Men's Grooming Promotional Video (1080x1920)" loading="lazy">
+          <span class="showcase-image-overlay-badge">PREMIERE PRO • 1080x1920 REEL</span>
+          <div class="thumb-play-overlay">
+            <div class="play-btn-circle">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                <polygon points="6,4 20,12 6,20"></polygon>
+              </svg>
+            </div>
+            <span class="play-hint-pill">PLAY</span>
+          </div>
+        </div>
+
+        <div class="showcase-content">
+          <div class="showcase-badges-row">
+            <span class="tech-badge">PREMIERE PRO</span>
+            <span class="tech-badge">AFTER EFFECTS</span>
+            <span class="tech-badge">COLOR GRADING</span>
+            <span class="tech-badge">BEAUTY &amp; GROOMING</span>
+          </div>
+
+          <h3 class="showcase-title">MEN'S GROOMING PROMOTIONAL VIDEO</h3>
+          <p class="showcase-desc">
+            A men's grooming promotional video featuring hairstyle transformations, styling recommendations,
+            before-and-after comparisons, and clean visual storytelling.
+          </p>
+
+          <ul class="showcase-features-list">
+            <li><span class="check-dot">✓</span> Before-and-after comparisons</li>
+            <li><span class="check-dot">✓</span> Men's hairstyle showcases</li>
+            <li><span class="check-dot">✓</span> Typography and text animation</li>
+            <li><span class="check-dot">✓</span> Product-style visual presentation</li>
+            <li><span class="check-dot">✓</span> Social media editing</li>
+          </ul>
+
+          <div class="tech-chips-row">
+            <span class="tech-chip">Premiere Pro CC</span>
+            <span class="tech-chip">After Effects</span>
+            <span class="tech-chip">Color Grading</span>
+            <span class="tech-chip">Typography Animation</span>
+            <span class="tech-chip">Social Media Reel</span>
+            <span class="tech-chip">4K Vertical Video</span>
+          </div>
+
+          <div class="showcase-actions-row">
+            <a href="index.html#contact" class="showcase-btn-primary">Hire for Video Editing ↗</a>
+            <a href="https://wa.me/917580048217" target="_blank" rel="noopener noreferrer"
+              class="showcase-btn-secondary">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Project 2: Cinematic City Aerial Edit -->
+      <div class="showcase-featured-card" id="card-cityaerial">
+        <div class="showcase-image-wrap has-video-preview" data-video="Untitled.mp4" tabindex="0" role="button"
+          aria-label="Click thumbnail to play Cinematic City Aerial Edit video">
+          <img src="thumb-cityaerial.jpg" alt="Cinematic City Aerial Edit Preview" loading="lazy">
+          <span class="showcase-image-overlay-badge">DAVINCI RESOLVE • 4K AERIAL EDIT</span>
+          <div class="thumb-play-overlay">
+            <div class="play-btn-circle">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                <polygon points="6,4 20,12 6,20"></polygon>
+              </svg>
+            </div>
+            <span class="play-hint-pill">PLAY</span>
+          </div>
+        </div>
+
+        <div class="showcase-content">
+          <div class="showcase-badges-row">
+            <span class="tech-badge">DAVINCI RESOLVE</span>
+            <span class="tech-badge">CINEMATIC EDITING</span>
+            <span class="tech-badge">COLOR GRADING</span>
+            <span class="tech-badge">AERIAL CINEMATOGRAPHY</span>
+          </div>
+
+          <h3 class="showcase-title">CINEMATIC CITY AERIAL EDIT</h3>
+          <p class="showcase-desc">
+            A cinematic city visuals project featuring aerial footage of skyscrapers and urban architecture. The video
+            uses smooth visual transitions, color grading, and animated typography to create a polished, cinematic look.
+          </p>
+
+          <ul class="showcase-features-list">
+            <li><span class="check-dot">✓</span> Aerial city footage editing</li>
+            <li><span class="check-dot">✓</span> Cinematic color grading</li>
+            <li><span class="check-dot">✓</span> Animated typography and text overlays</li>
+            <li><span class="check-dot">✓</span> Smooth transitions and visual pacing</li>
+            <li><span class="check-dot">✓</span> Urban architecture showcase</li>
+          </ul>
+
+          <div class="tech-chips-row">
+            <span class="tech-chip">DaVinci Resolve</span>
+            <span class="tech-chip">Cinematic Color Grading</span>
+            <span class="tech-chip">Aerial Footage</span>
+            <span class="tech-chip">Typography &amp; Overlays</span>
+            <span class="tech-chip">Visual Pacing</span>
+            <span class="tech-chip">4K UHD</span>
+          </div>
+
+          <div class="showcase-actions-row">
+            <a href="index.html#contact" class="showcase-btn-primary">Hire for Video Editing ↗</a>
+            <a href="https://wa.me/917580048217" target="_blank" rel="noopener noreferrer"
+              class="showcase-btn-secondary">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Project 3: Real Estate Promotional Video -->
+      <div class="showcase-featured-card" id="card-realestate">
+        <div class="showcase-image-wrap has-video-preview" data-video="streat.mp4" tabindex="0" role="button"
+          aria-label="Click thumbnail to play Real Estate Promotional Video">
+          <img src="thumb-realestate.jpg" alt="Real Estate Promotional Video (1080x1920)" loading="lazy">
+          <span class="showcase-image-overlay-badge">DAVINCI RESOLVE • 1080x1920 REEL</span>
+          <div class="thumb-play-overlay">
+            <div class="play-btn-circle">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                <polygon points="6,4 20,12 6,20"></polygon>
+              </svg>
+            </div>
+            <span class="play-hint-pill">PLAY</span>
+          </div>
+        </div>
+
+        <div class="showcase-content">
+          <div class="showcase-badges-row">
+            <span class="tech-badge">DAVINCI RESOLVE</span>
+            <span class="tech-badge">AFTER EFFECTS</span>
+            <span class="tech-badge">MOTION GRAPHICS</span>
+            <span class="tech-badge">REAL ESTATE</span>
+          </div>
+
+          <h3 class="showcase-title">REAL ESTATE PROMOTIONAL VIDEO</h3>
+          <p class="showcase-desc">
+            Created a real estate promotional video showcasing residential buildings, modern interiors, property amenities, and living spaces. Used animated image layouts, smooth transitions, and branded visuals to present the property in an engaging and professional way.
+          </p>
+
+          <ul class="showcase-features-list">
+            <li><span class="check-dot">✓</span> Real estate promotional video editing</li>
+            <li><span class="check-dot">✓</span> Animated property image layouts</li>
+            <li><span class="check-dot">✓</span> Interior and exterior showcases</li>
+            <li><span class="check-dot">✓</span> Smooth transitions and visual composition</li>
+            <li><span class="check-dot">✓</span> Logo and branding animation</li>
+          </ul>
+
+          <div class="tech-chips-row">
+            <span class="tech-chip">DaVinci Resolve</span>
+            <span class="tech-chip">After Effects</span>
+            <span class="tech-chip">Motion Graphics</span>
+            <span class="tech-chip">Property Showcase</span>
+            <span class="tech-chip">Branded Visuals</span>
+            <span class="tech-chip">4K Vertical Reel</span>
+          </div>
+
+          <div class="showcase-actions-row">
+            <a href="index.html#contact" class="showcase-btn-primary">Hire for Video Editing ↗</a>
+            <a href="https://wa.me/917580048217" target="_blank" rel="noopener noreferrer"
+              class="showcase-btn-secondary">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-projects Mini Grid -->
+      <div class="mini-projects-grid">
+        <div class="mini-project-card">
+          <span class="mini-project-tag">EDIT 01</span>
+          <h4>Commercial Brand Promo</h4>
+          <p>Clean corporate promo featuring modern typography animations, subtle sound design, voiceover mastering,
+            and branded color harmony.</p>
+        </div>
+        <div class="mini-project-card">
+          <span class="mini-project-tag">EDIT 02</span>
+          <h4>High-Energy Gaming Montage</h4>
+          <p>Dynamic velocity-edited montage with frame-perfect beat syncing, audio-reactive camera shakes, and smooth
+            motion blur transitions.</p>
+        </div>
+        <div class="mini-project-card">
+          <span class="mini-project-tag">EDIT 03</span>
+          <h4>Documentary Short Film</h4>
+          <p>Atmospheric documentary storytelling with nuanced pacing, ambient field audio layering, and filmic low-key
+            color grading.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Subsection 3: Motion Graphics Projects
+         ========================================== -->
+    <section class="project-showcase-section section-reveal" id="motiongraphics">
+      <div class="section-header-wrap">
+        <div>
+          <span class="section-tag">SUBSECTION 03 • 3D VFX &amp; KINETICS</span>
+          <h2 class="section-title-large">MOTION GRAPHICS &amp; 3D VISUALS</h2>
+        </div>
+        <p class="section-desc-muted">
+          Abstract 3D particle simulations, chrome metallic dynamics, and energetic kinetic typography sequences built
+          in After Effects and Cinema 4D.
+        </p>
+      </div>
+
+      <!-- Featured Project 1: Juice Soda Product Advertisement -->
+      <div class="showcase-featured-card" id="card-juicesoda">
+        <div class="showcase-image-wrap has-video-preview" data-video="Comp 1_1.mp4" tabindex="0" role="button"
+          aria-label="Click thumbnail to play Juice Soda Product Advertisement video">
+          <img src="thumb-juicesoda.jpg" alt="Juice Soda Product Advertisement Preview" loading="lazy">
+          <span class="showcase-image-overlay-badge">AFTER EFFECTS • MOTION ADVERTISEMENT</span>
+          <div class="thumb-play-overlay">
+            <div class="play-btn-circle">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                <polygon points="6,4 20,12 6,20"></polygon>
+              </svg>
+            </div>
+            <span class="play-hint-pill">PLAY</span>
+          </div>
+        </div>
+
+        <div class="showcase-content">
+          <div class="showcase-badges-row">
+            <span class="tech-badge">AFTER EFFECTS</span>
+            <span class="tech-badge">MOTION GRAPHICS</span>
+            <span class="tech-badge">PRODUCT AD</span>
+            <span class="tech-badge">3D COMPOSITION</span>
+          </div>
+
+          <h3 class="showcase-title">JUICE SODA PRODUCT ADVERTISEMENT</h3>
+          <p class="showcase-desc">
+            Created a vibrant product advertisement for a fictional juice soda brand, showcasing multiple fruit flavours through animated product visuals, floating fruit elements, colourful backgrounds, and dynamic typography. The project focuses on creating an eye-catching promotional video using motion graphics and product composition.
+          </p>
+
+          <ul class="showcase-features-list">
+            <li><span class="check-dot">✓</span> Product showcase animation</li>
+            <li><span class="check-dot">✓</span> Animated typography</li>
+            <li><span class="check-dot">✓</span> Floating fruit elements</li>
+            <li><span class="check-dot">✓</span> Colourful background transitions</li>
+            <li><span class="check-dot">✓</span> Product-focused composition</li>
+            <li><span class="check-dot">✓</span> Smooth motion graphics and visual effects</li>
+          </ul>
+
+          <div class="tech-chips-row">
+            <span class="tech-chip">After Effects</span>
+            <span class="tech-chip">Product Showcase</span>
+            <span class="tech-chip">Animated Typography</span>
+            <span class="tech-chip">Floating Elements</span>
+            <span class="tech-chip">Color Transitions</span>
+            <span class="tech-chip">Motion Graphics</span>
+          </div>
+
+          <div class="showcase-actions-row">
+            <a href="index.html#contact" class="showcase-btn-primary">Commission Motion VFX ↗</a>
+            <a href="https://wa.me/917580048217" target="_blank" rel="noopener noreferrer"
+              class="showcase-btn-secondary">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Project 2: Orange Product Advertisement -->
+      <div class="showcase-featured-card" id="card-orange">
+        <div class="showcase-image-wrap has-video-preview" data-video="Orange.mp4" tabindex="0" role="button"
+          aria-label="Click thumbnail to play Orange Product Advertisement video">
+          <img src="thumb-orange.jpg" alt="Orange Product Advertisement Preview (1080x1920)" loading="lazy">
+          <span class="showcase-image-overlay-badge">AFTER EFFECTS • 1080x1920 REEL</span>
+          <div class="thumb-play-overlay">
+            <div class="play-btn-circle">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                <polygon points="6,4 20,12 6,20"></polygon>
+              </svg>
+            </div>
+            <span class="play-hint-pill">PLAY</span>
+          </div>
+        </div>
+
+        <div class="showcase-content">
+          <div class="showcase-badges-row">
+            <span class="tech-badge">AFTER EFFECTS</span>
+            <span class="tech-badge">MOTION GRAPHICS</span>
+            <span class="tech-badge">PRODUCT AD</span>
+            <span class="tech-badge">VISUAL EFFECTS</span>
+          </div>
+
+          <h3 class="showcase-title">ORANGE PRODUCT ADVERTISEMENT</h3>
+          <p class="showcase-desc">
+            A promotional video showcasing an orange-themed product with engaging visuals and motion graphics.
+          </p>
+
+          <ul class="showcase-features-list">
+            <li><span class="check-dot">✓</span> Product showcase</li>
+            <li><span class="check-dot">✓</span> Motion graphics</li>
+            <li><span class="check-dot">✓</span> Visual effects</li>
+            <li><span class="check-dot">✓</span> Smooth transitions</li>
+          </ul>
+
+          <div class="tech-chips-row">
+            <span class="tech-chip">After Effects</span>
+            <span class="tech-chip">Product Showcase</span>
+            <span class="tech-chip">Motion Graphics</span>
+            <span class="tech-chip">Visual Effects</span>
+            <span class="tech-chip">Smooth Transitions</span>
+            <span class="tech-chip">4K Vertical Reel</span>
+          </div>
+
+          <div class="showcase-actions-row">
+            <a href="index.html#contact" class="showcase-btn-primary">Commission Motion VFX ↗</a>
+            <a href="https://wa.me/917580048217" target="_blank" rel="noopener noreferrer"
+              class="showcase-btn-secondary">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-projects Mini Grid -->
+      <div class="mini-projects-grid">
+        <div class="mini-project-card">
+          <span class="mini-project-tag">VFX 01</span>
+          <h4>Cyberpunk Logo Stinger</h4>
+          <p>Neon glitch brand intro featuring volumetric lens flares, chromatic aberration, digital distortion, and
+            heavy mechanical sound design.</p>
+        </div>
+        <div class="mini-project-card">
+          <span class="mini-project-tag">VFX 02</span>
+          <h4>3D Abstract Fluid Torus</h4>
+          <p>Floating liquid mercury toroidal geometries interacting with dynamic gravity fields and ambient purple
+            point lights.</p>
+        </div>
+        <div class="mini-project-card">
+          <span class="mini-project-tag">VFX 03</span>
+          <h4>Broadcast Social Title Pack</h4>
+          <p>Modular, highly reusable lower thirds, subscribe callouts, and animated data counters optimized for 4K
+            video production.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Subsection 4: UI/UX & Design Projects
+         ========================================== -->
+    <section class="project-showcase-section section-reveal" id="designproject">
+      <div class="section-header-wrap">
+        <div>
+          <span class="section-tag">SUBSECTION 04 • DIGITAL INTERFACES</span>
+          <h2 class="section-title-large">UI/UX &amp; GAMING INTERFACES</h2>
+        </div>
+        <p class="section-desc-muted">
+          Design systems, holographic sci-fi heads-up displays, interactive Figma prototypes, and responsive digital
+          layouts crafted for modern gaming and web experiences.
+        </p>
+      </div>
+
+      <div class="showcase-featured-card">
+        <div class="showcase-image-wrap">
+          <img src="project-design.jpg" alt="UI/UX Gaming Interface Preview" loading="lazy">
+          <span class="showcase-image-overlay-badge">FIGMA PROTOTYPE &amp; DESIGN SYSTEM</span>
+        </div>
+
+        <div class="showcase-content">
+          <div class="showcase-badges-row">
+            <span class="tech-badge">FIGMA</span>
+            <span class="tech-badge">UI/UX ARCHITECTURE</span>
+            <span class="tech-badge">GAMING HUD</span>
+            <span class="tech-badge">DESIGN TOKENS</span>
+          </div>
+
+          <h3 class="showcase-title">HOLOGRAPHIC SCI-FI HUD &amp; GAMING DASHBOARD</h3>
+          <p class="showcase-desc">
+            An immersive interface design system created in Figma tailored for futuristic PC games. Features
+            high-contrast dark mode palettes, clear visual hierarchy, and modular component tokens.
+          </p>
+
+          <ul class="showcase-features-list">
+            <li><span class="check-dot">✓</span> Futuristic HUD radar, status gauges, crosshairs, and dynamic equipment
+              wheels</li>
+            <li><span class="check-dot">✓</span> Atomic design component library with auto-layout variants &amp;
+              responsive constraints</li>
+            <li><span class="check-dot">✓</span> High-fidelity clickable prototype with interactive micro-animations
+              &amp; sound cues</li>
+            <li><span class="check-dot">✓</span> Accessible contrast compliance with glowing cyber neon accent states
+            </li>
+          </ul>
+
+          <div class="tech-chips-row">
+            <span class="tech-chip">Figma</span>
+            <span class="tech-chip">Adobe Photoshop</span>
+            <span class="tech-chip">Illustrator</span>
+            <span class="tech-chip">Design Systems</span>
+            <span class="tech-chip">Wireframing</span>
+          </div>
+
+          <div class="showcase-actions-row">
+            <a href="index.html#contact" class="showcase-btn-primary">Discuss Design Project ↗</a>
+            <a href="https://wa.me/917580048217" target="_blank" rel="noopener noreferrer"
+              class="showcase-btn-secondary">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-projects Mini Grid -->
+      <div class="mini-projects-grid">
+        <div class="mini-project-card">
+          <span class="mini-project-tag">DESIGN 01</span>
+          <h4>E-Sports Tournament Brand Identity</h4>
+          <p>Complete graphic identity suite including vector typography, streamer overlay frames, tournament brackets,
+            and social announcement templates.</p>
+        </div>
+        <div class="mini-project-card">
+          <span class="mini-project-tag">DESIGN 02</span>
+          <h4>Cyber Dark-Mode Portfolio System</h4>
+          <p>Glassmorphic interface architecture with responsive typography scales, ambient lighting layers, and sleek
+            interaction patterns.</p>
+        </div>
+        <div class="mini-project-card">
+          <span class="mini-project-tag">DESIGN 03</span>
+          <h4>Mobile Game Control Scheme</h4>
+          <p>Ergonomic touch HUD layouts with virtual thumbsticks, quick-cast ability clusters, and dynamic
+            portrait/landscape
+            adaptability.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <div class="projects-cta-box section-reveal">
+      <h2 class="projects-cta-title">HAVE A PROJECT IN MIND?</h2>
+      <p class="projects-cta-subtitle">
+        Whether you are building an indie game prototype, looking for cinematic video production, or need striking 3D
+        motion visuals, let's collaborate and bring your ideas to life.
+      </p>
+      <div class="projects-cta-btns">
+        <a href="index.html#contact" class="showcase-btn-primary">Start a Project With Me ↗</a>
+        <a href="https://wa.me/917580048217" target="_blank" rel="noopener noreferrer" class="showcase-btn-secondary">
+          Chat Directly on WhatsApp (+91 75800 48217)
+        </a>
+      </div>
+    </div>
+
+    <!-- Site Footer — Matches Header Aesthetic System -->
+    <footer class="site-footer">
+      <!-- Left Brand Logo (Matches Header) -->
+      <a href="index.html" class="brand-logo" aria-label="Home">
+        <img src="logo-transparent.png" alt="Logo" class="brand-logo-img">
+      </a>
+
+      <!-- Right Navigation Pills & Go To Up Button -->
+      <nav>
+        <ul class="nav-items footer-nav-items">
+          <li><a href="index.html" class="nav-pill">HOME</a></li>
+          <li><a href="#all" class="nav-pill highlight" data-nav-filter="all">PROJECTS</a></li>
+          <li><a href="#gamedev" class="nav-pill" data-nav-filter="gamedev">GAMES DEV</a></li>
+          <li><a href="#videoediting" class="nav-pill" data-nav-filter="videoediting">VIDEO EDITING</a></li>
+          <li><a href="#motiongraphics" class="nav-pill" data-nav-filter="motiongraphics">MOTION GRAPHICS</a></li>
+          <li><a href="#designproject" class="nav-pill" data-nav-filter="designproject">UI/UX DESIGN</a></li>
+          <li><a href="index.html#contact" class="nav-pill">GET IN TOUCH</a></li>
+          <li>
+            <a href="#top" class="go-up-btn" aria-label="Go to up"
+              onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">
+              <span>UP</span>
+              <span class="up-icon">↑</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+
+  </div>
+
+  <!-- ==========================================
+       Project Details Modal (Dynamic)
+       ========================================== -->
+  <div class="project-modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modalTitle">
+    <div class="project-modal-dialog">
+      <!-- Close Button -->
+      <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Close project details">
+        ✕
+      </button>
+
+      <!-- Media Area (Large Thumbnail / Screenshot) -->
+      <div class="modal-media-wrap">
+        <div class="modal-image-wrap" id="modalImageWrap">
+          <img id="modalThumbnail" src="thumb-flappybird.png" alt="Project Screenshot" loading="lazy">
+        </div>
+      </div>
+
+      <!-- Modal Body Content -->
+      <div class="modal-content-body">
+        <div class="modal-header-meta">
+          <div class="modal-badges-row">
+            <span class="tech-badge" id="modalEngineBadge">UNITY 6 • C#</span>
+            <span class="tech-chip" id="modalCategoryBadge">2D GAME DEV</span>
+          </div>
+          <h2 class="modal-title" id="modalTitle">Project Title</h2>
+          <span class="modal-category-text" id="modalCategoryText">Category</span>
+        </div>
+
+        <div class="modal-section-block">
+          <h4 class="modal-section-title">PROJECT DESCRIPTION</h4>
+          <p class="modal-desc" id="modalDescription"></p>
+        </div>
+
+        <div class="modal-section-block">
+          <h4 class="modal-section-title">IMPLEMENTED FEATURES</h4>
+          <ul class="showcase-features-list modal-features-list" id="modalFeaturesList"></ul>
+        </div>
+
+        <div class="modal-section-block">
+          <h4 class="modal-section-title">TECHNOLOGY STACK</h4>
+          <div class="tech-chips-row" id="modalTechStack"></div>
+        </div>
+
+        <!-- Links Row: Only displayed if valid URLs are provided -->
+        <div class="modal-actions-row">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="showcase-btn-primary modal-action-btn"
+            id="modalPlayBtn" style="display: none;">
+            <span>Play Game</span>
+            <span>↗</span>
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="showcase-btn-secondary modal-action-btn"
+            id="modalSourceBtn" style="display: none;">
+            <span>Source Code (GitHub)</span>
+            <span>↗</span>
+          </a>
+          <a href="index.html#contact" class="showcase-btn-secondary">
+            <span>Inquire About Project</span>
+            <span>↗</span>
+          </a>
+          <a href="https://wa.me/917580048217" target="_blank" rel="noopener noreferrer" class="showcase-btn-secondary">
+            <span>Chat on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ultra-smooth Scroll Controller & Interactivity -->
+  <script src="script.js"></script>
+</body>
+
+</html>

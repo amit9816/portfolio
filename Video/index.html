@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DVSY — Design & Freedom</title>
+  <!-- Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Background Frame Sequence Canvas -->
+  <canvas id="canvas"></canvas>
+  <!-- Ambient Contrast Overlay -->
+  <div class="ambient-overlay"></div>
+  <!-- Interactive Webpage Content -->
+  <div class="page-container">
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+      <a href="#hero" class="brand-logo" aria-label="Home">
+        <img src="logo-transparent.png" alt="Logo" class="brand-logo-img">
+      </a>
+      <nav>
+        <ul class="nav-items">
+          <li><a href="#hero" class="nav-pill">HOME</a></li>
+          <li><a href="projects.html" class="nav-pill">PROJECTS</a></li>
+          <li><a href="projects.html#gamedev" class="nav-pill">GAMES DEV</a></li>
+          <li><a href="projects.html#videoediting" class="nav-pill">VIDEO EDITING</a></li>
+          <li><a href="projects.html#motiongraphics" class="nav-pill">MOTION GRAPHICS</a></li>
+          <li><a href="projects.html#designproject" class="nav-pill">UI/UX DESIGN</a></li>
+          <li><a href="#contact" class="nav-pill highlight">GET IN TOUCH</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- Section 1: Hero Section -->
+    <section class="hero-section section-reveal" id="hero">
+      <h1 class="hero-title kinetic-title">
+        Hi, I'm
+        <br>
+        Amit Kumar
+        <br>
+        GAME DEVELOPER <br>
+        &amp; VIDEO EDITOR
+      </h1>
+      <div class="hero-bottom">
+        <p class="hero-subtitle scroll-reveal delay-1">
+          I am Amit Kumar, a BCA graduate from Maharaja Agrasen University with a CGPA of 7.3, focused on game
+          development, video editing, and graphic/UI design.
+          My main development focus is Unity and C#, where I build gameplay systems, player movement, camera systems,
+          input, tilemaps, colliders, racing mechanics, and 2D game prototypes. I also create edited video content and
+          visual designs for digital projects.
+        </p>
+        <a href="#projects" class="hero-action scroll-reveal delay-2">
+          <div class="circle-icon">↓</div>
+          <span>LEARN MORE</span>
+        </a>
+      </div>
+    </section>
+    <!-- Section 2: Projects Section -->
+    <section class="projects-section section-reveal" id="projects">
+      <div class="section-header-wrap">
+        <div>
+          <span class="section-tag scroll-reveal">SELECTED WORKS</span>
+          <h2 class="section-title-large kinetic-title delay-1">FEATURED PROJECTS</h2>
+        </div>
+        <p class="section-desc-muted scroll-reveal delay-2">
+          Hands-on technical and artistic productions across game engine architecture, cinematic editing, visual
+          effects, and gaming interfaces.
+        </p>
+      </div>
+      <div class="projects-grid">
+        <!-- Subsection 1: Game Dev Projects -->
+        <article class="project-card scroll-reveal delay-1">
+          <a href="projects.html#gamedev" class="project-thumb-link" aria-label="Explore Game Dev Projects">
+            <div class="project-thumb">
+              <img src="project-gamedev.jpg" alt="Unity 2D Game Dev Projects Preview" loading="lazy">
+            </div>
+          </a>
+          <div>
+            <span class="project-badge">UNITY 6 • C# • 2D</span>
+            <h3>GAME DEV PROJECTS</h3>
+          </div>
+          <a href="projects.html#gamedev" class="project-action">
+            <span class="icon-round">↗</span>
+            <span>EXPLORE PROJECTS</span>
+          </a>
+        </article>
+        <!-- Subsection 2: Video Editing Project -->
+        <article class="project-card scroll-reveal delay-2">
+          <a href="projects.html#videoediting" class="project-thumb-link" aria-label="Explore Video Editing Project">
+            <div class="project-thumb">
+              <img src="project-videoedit.jpg" alt="Video Editing Project Preview" loading="lazy">
+            </div>
+          </a>
+          <div>
+            <span class="project-badge">PREMIERE PRO • DAVINCI</span>
+            <h3>VIDEO EDITING PROJECT</h3>
+          </div>
+          <a href="projects.html#videoediting" class="project-action">
+            <span class="icon-round">↗</span>
+            <span>EXPLORE PROJECT</span>
+          </a>
+        </article>
+        <!-- Subsection 3: Motion Graphics Projects -->
+        <article class="project-card scroll-reveal delay-3">
+          <a href="projects.html#motiongraphics" class="project-thumb-link"
+            aria-label="Explore Motion Graphics Projects">
+            <div class="project-thumb">
+              <img src="project-motion.jpg" alt="Motion Graphics Projects Preview" loading="lazy">
+            </div>
+          </a>
+          <div>
+            <span class="project-badge">AFTER EFFECTS • 3D VFX</span>
+            <h3>MOTION GRAPHICS PROJECTS</h3>
+          </div>
+          <a href="projects.html#motiongraphics" class="project-action">
+            <span class="icon-round">↗</span>
+            <span>EXPLORE PROJECT</span>
+          </a>
+        </article>
+        <!-- Subsection 4: Design Project -->
+        <article class="project-card scroll-reveal delay-4">
+          <a href="projects.html#designproject" class="project-thumb-link" aria-label="Explore Design Project">
+            <div class="project-thumb">
+              <img src="project-design.jpg" alt="Design Project Preview" loading="lazy">
+            </div>
+          </a>
+          <div>
+            <span class="project-badge">UI/UX • FIGMA • GRAPHICS</span>
+            <h3>DESIGN PROJECT</h3>
+          </div>
+          <a href="projects.html#designproject" class="project-action">
+            <span class="icon-round">↗</span>
+            <span>EXPLORE PROJECT</span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Contact Section -->
+    <section class="contact-section section-reveal" id="contact">
+      <div class="contact-container scroll-reveal">
+        <h2 class="contact-title kinetic-title">Contact me</h2>
+
+        <div class="contact-main-grid">
+          <!-- Left Info Column -->
+          <div class="contact-info-col scroll-reveal delay-1">
+            <div class="contact-info-block">
+              <h4>Manhattan, New York</h4>
+              <p>2026</p>
+            </div>
+            <div class="contact-info-block">
+              <h4>Office hours</h4>
+              <p>Monday - Friday<br>11 AM - 2 PM</p>
+            </div>
+          </div>
+
+          <!-- Right Form Column -->
+          <form class="contact-form scroll-reveal delay-2" id="contactForm" onsubmit="handleContactSubmit(event)">
+            <!-- Name (required) -->
+            <div class="form-group-wrap">
+              <label class="form-label-bold">Name (required)</label>
+              <div class="form-split-row">
+                <div class="input-field-wrap">
+                  <label class="input-sublabel" for="firstName">First Name</label>
+                  <input type="text" id="firstName" name="firstName" required class="contact-input"
+                    placeholder="First Name">
+                </div>
+                <div class="input-field-wrap">
+                  <label class="input-sublabel" for="lastName">Last Name</label>
+                  <input type="text" id="lastName" name="lastName" required class="contact-input"
+                    placeholder="Last Name">
+                </div>
+              </div>
+            </div>
+
+            <!-- Service -->
+            <div class="form-group-wrap">
+              <label class="form-label-bold" for="serviceSelect">Service</label>
+              <div class="select-field-wrap">
+                <select id="serviceSelect" name="service" class="contact-select" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="Game Development (Unity / C#)">Game Development (Unity / C#)</option>
+                  <option value="Video Editing (Premiere / DaVinci)">Video Editing (Premiere / DaVinci)</option>
+                  <option value="Motion Graphics (After Effects / 3D)">Motion Graphics (After Effects / 3D)</option>
+                  <option value="UI/UX &amp; Graphic Design">UI/UX &amp; Graphic Design</option>
+                  <option value="Full Project Collaboration">Full Project Collaboration</option>
+                </select>
+                <span class="select-arrow">⌄</span>
+              </div>
+            </div>
+
+            <!-- Email (required) -->
+            <div class="form-group-wrap">
+              <label class="form-label-bold" for="userEmail">Email (required)</label>
+              <input type="email" id="userEmail" name="email" required class="contact-input"
+                placeholder="yourname@domain.com">
+            </div>
+
+            <!-- Sign up for news and updates -->
+            <div class="checkbox-row">
+              <label class="checkbox-container">
+                <input type="checkbox" id="newsUpdates" name="newsUpdates">
+                <span class="checkmark-circle"></span>
+                <span>Sign up for news and updates</span>
+              </label>
+            </div>
+
+            <!-- Project description -->
+            <div class="form-group-wrap">
+              <label class="form-label-bold" for="projectDesc">Project description</label>
+              <textarea id="projectDesc" name="description" rows="3" class="contact-input contact-textarea"
+                placeholder="Tell me about your project, goals, or timeline..."></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="submit-wrap">
+              <button type="submit" class="contact-submit-pill">Submit</button>
+              <span class="submit-feedback" id="submitFeedback"></span>
+            </div>
+          </form>
+        </div>
+
+        <!-- Bottom Footer Row -->
+        <div class="contact-footer-row scroll-reveal delay-3">
+          <a href="mailto:amitkumar009t@gmail.com" class="contact-footer-email">amitkumar009t@gmail.com</a>
+          <a href="https://wa.me/917580048217" target="_blank" rel="noopener noreferrer" class="contact-footer-phone"
+            aria-label="Chat on WhatsApp with Amit Kumar (+91 75800 48217)">
+            <svg class="whatsapp-icon" width="36" height="36" viewBox="0 0 24 24" fill="#25D366">
+              <path
+                d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24zm4.52 11.64c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.26-1.5-1.4-1.75-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08 0 1.23.89 2.41 1.02 2.58.12.17 1.76 2.69 4.27 3.77.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.3z" />
+            </svg>
+            <span>+91 75800 48217</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Follow Me -->
+    <section class="follow-section section-reveal" id="follow">
+      <h2 class="follow-title kinetic-title">Follow <span class="follow-highlight">Me</span></h2>
+      <p class="follow-subtitle scroll-reveal delay-1">
+        Stay updated with my latest projects, game development progress,<br>
+        video edits and creative work.
+      </p>
+
+      <div class="follow-socials-grid">
+        <!-- Instagram Link -->
+        <a href="https://instagram.com/demonicdimensions?vrfl=MWdhMHV0ZWU5eWN5" target="_blank"
+          rel="noopener noreferrer" class="follow-card instagram scroll-reveal delay-1"
+          aria-label="Follow @demonicdimensions on Instagram">
+          <div class="follow-circle">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#ff2a73" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </div>
+          <span class="follow-label">Instagram</span>
+        </a>
+
+        <!-- LinkedIn Link -->
+        <a href="https://www.linkedin.com/in/amit-kumar-6ba9b334b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"
+          target="_blank" rel="noopener noreferrer" class="follow-card linkedin scroll-reveal delay-2"
+          aria-label="Connect with Amit Kumar on LinkedIn">
+          <div class="follow-circle">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="#0099ff">
+              <circle cx="4.98" cy="4.5" r="2.4" />
+              <rect x="2.5" y="9.5" width="4.96" height="12" rx="1" />
+              <path
+                d="M10 9.5h4.7v1.8h.07c.65-1.15 2.22-2.3 4.45-2.3 4.2 0 4.98 2.6 4.98 6.4V21.5h-4.9v-5.4c0-1.4-.03-3.1-2-3.1-2 0-2.3 1.4-2.3 3V21.5H10V9.5z" />
+            </svg>
+          </div>
+          <span class="follow-label">LinkedIn</span>
+        </a>
+
+        <!-- YouTube Link -->
+        <a href="https://youtube.com/@demonicdimensions-i1u?si=hn9sqOH1HFW2SYNj" target="_blank"
+          rel="noopener noreferrer" class="follow-card youtube scroll-reveal delay-3"
+          aria-label="Subscribe to @demonicdimensions on YouTube">
+          <div class="follow-circle">
+            <svg width="38" height="26" viewBox="0 0 28 20" fill="none">
+              <path
+                d="M27.4 3.1c-.3-1.2-1.3-2.1-2.5-2.4C22.7 0 14 0 14 0S5.3 0 3.1.7C1.9 1 1 1.9.6 3.1 0 5.3 0 10 0 10s0 4.7.6 6.9c.3 1.2 1.3 2.1 2.5 2.4 2.2.7 10.9.7 10.9.7s8.7 0 10.9-.7c1.2-.3 2.1-1.2 2.5-2.4.6-2.2.6-6.9.6-6.9s0-4.7-.6-6.9z"
+                fill="#ffffff" />
+              <polygon points="11.2,14.3 18.5,10 11.2,5.7" fill="#ef4444" />
+            </svg>
+          </div>
+          <span class="follow-label">YouTube</span>
+        </a>
+      </div>
+    </section>
+    <!-- Footer Section (Header Style with Go To Up Button) -->
+    <footer class="site-footer">
+      <!-- Left Brand Logo (Matches Header) -->
+      <a href="#hero" class="brand-logo" aria-label="Home">
+        <img src="logo-transparent.png" alt="Logo" class="brand-logo-img">
+      </a>
+
+      <!-- Right Navigation Pills & Go To Up Button -->
+      <nav>
+        <ul class="nav-items footer-nav-items">
+          <li><a href="#hero" class="nav-pill">HOME</a></li>
+          <li><a href="projects.html" class="nav-pill">PROJECTS</a></li>
+          <li><a href="projects.html#gamedev" class="nav-pill">GAMES DEV</a></li>
+          <li><a href="projects.html#videoediting" class="nav-pill">VIDEO EDITING</a></li>
+          <li><a href="projects.html#motiongraphics" class="nav-pill">MOTION GRAPHICS</a></li>
+          <li><a href="projects.html#designproject" class="nav-pill">UI/UX DESIGN</a></li>
+          <li><a href="#contact" class="nav-pill highlight">GET IN TOUCH</a></li>
+          <li>
+            <a href="#hero" class="go-up-btn" aria-label="Go to up"
+              onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">
+              <span>UP</span>
+              <span class="up-icon">↑</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+  </div>
+  <!-- Ultra-smooth Canvas Scroll Controller -->
+  <script src="script.js"></script>
+</body>
+
+</html>
