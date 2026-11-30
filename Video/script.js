@@ -296,9 +296,9 @@ const gameProjectsData = {
     // Gameplay video
     videoUrl: "lv_0_20261005084433.mp4",
     // Paste your playable build link here (e.g., WebGL itch.io URL)
-    playableUrl: "",
+    playableUrl: "https://amit9816.itch.io/endless-bird",
     // Paste your GitHub repository link here
-    githubUrl: ""
+    githubUrl: "https://github.com/amit9816/2D-Bird-Game/tree/main/Assets/Script"
   },
   actionrpg: {
     title: "Action RPG Game",
@@ -322,10 +322,10 @@ const gameProjectsData = {
     thumbnail: "thumb-actionrpg.png",
     // Gameplay video
     videoUrl: "Timeline 1.mp4",
-    // Playable game build URL (placeholder)
-    playableUrl: "",
-    // GitHub repository URL (placeholder)
-    githubUrl: ""
+    // Playable game build URL
+    playableUrl: "https://amit9816.itch.io/action-rpg-game",
+    // GitHub repository URL
+    githubUrl: "https://github.com/amit9816/Action-RPG-Game/tree/main/Assets/scripts"
   }
 };
 
@@ -414,7 +414,8 @@ function initProjectDetailsModal() {
       const projectId = this.getAttribute('data-project');
       const data = gameProjectsData[projectId];
       if (data && data.playableUrl && data.playableUrl.trim() !== '') {
-        window.open(data.playableUrl.trim(), '_blank');
+        e.preventDefault();
+        window.open(data.playableUrl.trim(), '_blank', 'noopener,noreferrer');
         return;
       }
       e.preventDefault();
@@ -435,7 +436,8 @@ function initProjectDetailsModal() {
       const projectId = this.getAttribute('data-project');
       const data = gameProjectsData[projectId];
       if (data && data.githubUrl && data.githubUrl.trim() !== '') {
-        window.open(data.githubUrl.trim(), '_blank');
+        e.preventDefault();
+        window.open(data.githubUrl.trim(), '_blank', 'noopener,noreferrer');
         return;
       }
       e.preventDefault();
