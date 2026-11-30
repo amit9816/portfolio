@@ -81,7 +81,9 @@ function handleContactSubmit(event) {
   }
 
   const win = window.open(gmailUrl, '_blank');
-  if (!win || win.closed) {
+  if (win) {
+    win.opener = null;
+  } else {
     window.location.href = mailtoUrl;
   }
 }
@@ -170,17 +172,13 @@ function initProjectFiltering() {
       const shouldShow = (normalized === 'all' || sec.id.toLowerCase() === normalized);
       if (shouldShow) {
         sec.style.display = 'block';
-        sec.classList.remove('filter-fade-out');
+        sec.classList.add('is-visible');
+        sec.classList.remove('filter-fade-in');
         void sec.offsetWidth; // force reflow for smooth animation
         sec.classList.add('filter-fade-in');
       } else {
         sec.classList.remove('filter-fade-in');
-        sec.classList.add('filter-fade-out');
-        setTimeout(() => {
-          if (sec.classList.contains('filter-fade-out')) {
-            sec.style.display = 'none';
-          }
-        }, 300);
+        sec.style.display = 'none';
       }
     });
 
@@ -250,7 +248,7 @@ function initProjectFiltering() {
   });
 
   // On page load, check if URL has hash (e.g. #gamedev, #videoediting, #motiongraphics)
-  const initialHash = window.location.hash.replace('#', '').trim();
+  const initialHash = window.location.hash.replace('#', '').trim().toLowerCase();
   if (initialHash && document.getElementById(initialHash)) {
     applyProjectFilter(initialHash, false);
     setTimeout(() => {
@@ -275,7 +273,6 @@ const gameProjectsData = {
   flappybird: {
     title: "2D Bird Game",
     category: "2D Game Development",
-    technology: "Unity, C#",
     engineBadge: "UNITY • C#",
     categoryBadge: "2D BIRD GAME",
     shortDesc: "An endless 2D bird-flying arcade game made in Unity and C#, featuring bird movement and animations, random pipe spawning, score & high score system, sound effects, pause & resume, and game over logic.",
@@ -291,19 +288,13 @@ const gameProjectsData = {
       "Collision detection and Game Over logic",
       "Clean C# scripts and responsive Canvas UI"
     ],
-    // Original thumbnail image from project
     thumbnail: "thumb-flappybird.png",
-    // Gameplay video
-    videoUrl: "lv_0_20261005084433.mp4",
-    // Paste your playable build link here (e.g., WebGL itch.io URL)
     playableUrl: "https://amit9816.itch.io/endless-bird",
-    // Paste your GitHub repository link here
     githubUrl: "https://github.com/amit9816/2D-Bird-Game/tree/main/Assets/Script"
   },
   actionrpg: {
     title: "Action RPG Game",
     category: "2D Action Game",
-    technology: "Unity, C#",
     engineBadge: "UNITY • C#",
     categoryBadge: "2D ACTION RPG",
     shortDesc: "A 2D action RPG game developed in Unity, featuring player movement, enemy combat, coin collection, health management, and interactive game menus.",
@@ -318,13 +309,8 @@ const gameProjectsData = {
       "Main menu, pause menu, and game-over screen",
       "Sound effects and volume settings"
     ],
-    // Project thumbnail
     thumbnail: "thumb-actionrpg.png",
-    // Gameplay video
-    videoUrl: "Timeline 1.mp4",
-    // Playable game build URL
     playableUrl: "https://amit9816.itch.io/action-rpg-game",
-    // GitHub repository URL
     githubUrl: "https://github.com/amit9816/Action-RPG-Game/tree/main/Assets/scripts"
   }
 };
@@ -359,7 +345,12 @@ function initProjectDetailsModal() {
     modalFeaturesList.innerHTML = '';
     (data.features || []).forEach(feat => {
       const li = document.createElement('li');
-      li.innerHTML = `<span class="check-dot">✓</span> <span>${feat}</span>`;
+      const dot = document.createElement('span');
+      dot.className = 'check-dot';
+      dot.textContent = '✓';
+      const label = document.createElement('span');
+      label.textContent = feat;
+      li.append(dot, label);
       modalFeaturesList.appendChild(li);
     });
 
@@ -411,15 +402,11 @@ function initProjectDetailsModal() {
   // Game Dev Card Action Buttons ("Play Game" and "Source Code")
   document.querySelectorAll('.gamedev-btn-play').forEach(btn => {
     btn.addEventListener('click', function (e) {
-      const projectId = this.getAttribute('data-project');
-      const data = gameProjectsData[projectId];
-      if (data && data.playableUrl && data.playableUrl.trim() !== '') {
-        e.preventDefault();
-        window.open(data.playableUrl.trim(), '_blank', 'noopener,noreferrer');
-        return;
-      }
+      const href = this.getAttribute('href');
+      if (href && href !== '#') return;
+
       e.preventDefault();
-      // If no external playable build link is set, trigger inline gameplay video preview
+      const projectId = this.getAttribute('data-project');
       const card = this.closest('.gamedev-card');
       const thumb = card ? card.querySelector('.has-video-preview') : null;
       if (thumb) {
@@ -433,15 +420,11 @@ function initProjectDetailsModal() {
 
   document.querySelectorAll('.gamedev-btn-code').forEach(btn => {
     btn.addEventListener('click', function (e) {
-      const projectId = this.getAttribute('data-project');
-      const data = gameProjectsData[projectId];
-      if (data && data.githubUrl && data.githubUrl.trim() !== '') {
-        e.preventDefault();
-        window.open(data.githubUrl.trim(), '_blank', 'noopener,noreferrer');
-        return;
-      }
+      const href = this.getAttribute('href');
+      if (href && href !== '#') return;
+
       e.preventDefault();
-      // If no GitHub link is set, open modal with full technical specs & architecture
+      const projectId = this.getAttribute('data-project');
       stopAllCardVideos();
       if (projectId) openModal(projectId);
     });
@@ -486,7 +469,7 @@ function stopCardVideo(thumb) {
   if (video) {
     video.pause();
     video.currentTime = 0;
-    video.src = '';
+    video.removeAttribute('src');
     video.load();
     video.remove();
   }
@@ -570,7 +553,7 @@ function initThumbnailVideoPlayer() {
 
       const playPromise = video.play();
       if (playPromise !== undefined) {
-        playPromise.catch(err => {
+        playPromise.catch(() => {
           // If unmuted autoplay blocked by browser policy, fallback to muted autoplay
           video.muted = true;
           video.play().catch(e => console.error('Video autoplay error:', e));
@@ -812,6 +795,18 @@ function initStarsAnimation() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+  const contactForm = document.getElementById('contactForm');
+  if (contactForm) {
+    contactForm.addEventListener('submit', handleContactSubmit);
+  }
+
+  document.querySelectorAll('.go-up-btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+
   initProjectFiltering();
   initProjectDetailsModal();
   initThumbnailVideoPlayer();

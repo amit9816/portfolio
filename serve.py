@@ -29,6 +29,9 @@ class RangeRequestHandler(SimpleHTTPRequestHandler):
         start = int(match.group(1))
         end = int(match.group(2)) if match.group(2) else filesize - 1
         end = min(end, filesize - 1)
+        if start >= filesize or start > end:
+            self.send_error(416, 'Requested Range Not Satisfiable')
+            return None
         length = end - start + 1
 
         self.send_response(206)
